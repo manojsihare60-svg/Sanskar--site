@@ -1,2 +1,1 @@
-# Sanskar--site
-Never give up 
+https://github.com/manojsihare60-svg/Sanskar--site.git#
